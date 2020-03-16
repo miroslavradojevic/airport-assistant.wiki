@@ -5,5 +5,7 @@ Introduction, title _Airport robot helper_ comes out with single-color backgroun
 
 ![Scene 01 - Intro](https://miroslavradojevic.stackstorage.com/s/nZtFjPWxGTe7DSb)
 
+![Scene 01 - Intro](https://github.com/miroslavradojevic/airport-assistant/blob/master/assets/sketch/scene_01.jpg)
+
 ### Scene 2 
 
