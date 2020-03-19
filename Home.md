@@ -9,3 +9,8 @@ Airport graphic comes into the scene, airport building is shown as the place whe
 
 ### Scene 3
 Location: airport terminal hall.
+
+Issue: when importing SVG files into blender, to avoid loss of color and definition, components need to be layered in the same sequence they are layered in the SVG file.Use Oscurart
+[import SVG](https://blender.stackexchange.com/questions/51962/when-importing-svg-from-inkscape-losses-of-color-and-definition)
+
+[Oscurart tools plugin](https://blender.stackexchange.com/questions/5156/how-to-distribute-objects-evenly)
