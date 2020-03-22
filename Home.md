@@ -17,3 +17,7 @@ Issue: when importing SVG files into blender, to avoid loss of color and definit
 
 ### Scene XY
 [https://www.worldairportawards.com/worlds-best-transit-airports-2019/](https://www.worldairportawards.com/worlds-best-transit-airports-2019/)
+[Schiphol](https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table?dl=30C5B)
+[Frankfurt](https://www.fraport.com/en/misc/binaer/traffic-figures/air-traffic-statistic/current_air_traffic_statistics/_jcr_content.file/air-traffic-statistics-2018.pdf)
+[Heathrow](https://www.heathrow.com/company/about-heathrow/company-information/facts-and-figures)
+
