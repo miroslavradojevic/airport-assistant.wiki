@@ -6,17 +6,21 @@ Introduction, title _Airport robot helper_ comes out with single-color backgroun
 ![Scene 01 - Intro](https://github.com/miroslavradojevic/airport-assistant/blob/master/assets/sketch/scene_01.jpg)
 
 ### Scene 2 
-Airport graphic comes into the scene, airport building is shown as the place where the animation scenario occurs. Building appears and disappears but makes it clear that what would happen later occurs at the airport.
+Airport graphic comes into the scene, airport building is shown as the place where the animation scenario occurs. Building appears and disappears but makes it clear that what would happen later occurs at the airport. 
+
+Hint: Importing layered SVGs into inheritly 3D Blender environment means that all objects need to be distributed along z-axis of the orthogonal projection with respect to their appearance in the SVG file.
 
 ### Scene 3
-Location: airport terminal hall. There is waiting lounge with people sitting, some are walking and robot moves around them casting laser rays that simulate lidar.
+Location: airport terminal hall. There is waiting lounge with people sitting, some other are walking and robot moves around them casting laser rays that simulate lidar sensing.
 
-Issue: when importing SVG files into blender, to avoid loss of color and definition, components need to be layered in the same sequence they are layered in the SVG file.Use Oscurart
-[import SVG](https://blender.stackexchange.com/questions/51962/when-importing-svg-from-inkscape-losses-of-color-and-definition)
+Issue: when importing SVG files into blender, to avoid [loss of color and definition](https://blender.stackexchange.com/questions/51962/when-importing-svg-from-inkscape-losses-of-color-and-definition), components need to be layered in the same sequence they are layered in the SVG file. To accmplish that, use [Oscurart tools plugin](https://blender.stackexchange.com/questions/5156/how-to-distribute-objects-evenly) to distribute object evenly along z-axis. That way SVGs will othogonally be seen in the same way they are layered in the imported SVG drawing.
 
-[Oscurart tools plugin](https://blender.stackexchange.com/questions/5156/how-to-distribute-objects-evenly)
+### Scene 4
 
-### Scene XY
+
+### Scene 5
+
+Some research info on transit passengers on key airports
 [https://www.worldairportawards.com/worlds-best-transit-airports-2019/](https://www.worldairportawards.com/worlds-best-transit-airports-2019/)
 [Schiphol](https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table?dl=30C5B)
 [Frankfurt](https://www.fraport.com/en/misc/binaer/traffic-figures/air-traffic-statistic/current_air_traffic_statistics/_jcr_content.file/air-traffic-statistics-2018.pdf)
