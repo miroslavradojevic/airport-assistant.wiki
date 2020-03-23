@@ -6,10 +6,10 @@ Introduction, title _Airport robot helper_ comes out with single-color backgroun
 ![Scene 01 - Intro](https://github.com/miroslavradojevic/airport-assistant/blob/master/assets/sketch/scene_01.jpg)
 
 ### Scene 2 
-Airport graphic comes into the scene, airport building is shown as the place where the animation scenario occurs.
+Airport graphic comes into the scene, airport building is shown as the place where the animation scenario occurs. Building appears and disappears but makes it clear that what would happen later occurs at the airport.
 
 ### Scene 3
-Location: airport terminal hall.
+Location: airport terminal hall. There is waiting lounge with people sitting, some are walking and robot moves around them casting laser rays that simulate lidar.
 
 Issue: when importing SVG files into blender, to avoid loss of color and definition, components need to be layered in the same sequence they are layered in the SVG file.Use Oscurart
 [import SVG](https://blender.stackexchange.com/questions/51962/when-importing-svg-from-inkscape-losses-of-color-and-definition)
