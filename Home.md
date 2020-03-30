@@ -44,6 +44,11 @@ Boarding pass is presented to the robot so that it knows what the destination is
 ### Scene 9
 Guidance mode: robot goes ahead while the passenger follows the robot in the direction towards the gate. Symbol in the top corner indicates that they are heading towards the gate read in the Scene 8
 
+![Scene 09 - Move towards the destination gate](https://github.com/miroslavradojevic/airport-assistant/blob/master/assets/sketch/scene_09.jpg)
+
+### Scene 9.1 (TODO)
+Extend it with the bird-view mapping of the navigation, similarly as in Scene 5.1
+
 ### Scene 10
 Passenger and robot reach the destination gate. Passenger picks up the luggage and reports at the gate desk before boarding - mission accomplished.
 
