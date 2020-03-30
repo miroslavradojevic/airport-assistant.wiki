@@ -16,9 +16,12 @@ Location: airport terminal hall. There is waiting lounge with people sitting, so
 Issue: when importing SVG files into blender, to avoid [loss of color and definition](https://blender.stackexchange.com/questions/51962/when-importing-svg-from-inkscape-losses-of-color-and-definition), components need to be layered in the same sequence they are layered in the SVG file. To accmplish that, use [Oscurart tools plugin](https://blender.stackexchange.com/questions/5156/how-to-distribute-objects-evenly) to distribute object evenly along z-axis. That way SVGs will othogonally be seen in the same way they are layered in the imported SVG drawing.
 
 ### Scene 4
-
+Introduce the collision avoidance and indoor navigation functionalities - do it graphically, with symbols for each feature and affiliate with robot.
 
 ### Scene 5
+Demonstrate both by showing robot movement in a crowded terminal hall. Robot moves from left to right among passengers and shows rays representing either camera or laser (lidar).
+
+
 
 Some research info on transit passengers on key airports
 [https://www.worldairportawards.com/worlds-best-transit-airports-2019/](https://www.worldairportawards.com/worlds-best-transit-airports-2019/)
