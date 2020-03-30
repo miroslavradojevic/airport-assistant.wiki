@@ -32,7 +32,15 @@ Give an overview of what is happening from the bird view: show the robot moving 
 Similarly as with Scene 5, show symbols for the next set of AI functionalities: passenger guidance and passenger following. Animate it and show each feature with a symbol.
 
 ### Scene 7
-Passenger with luggage stands in front of the  
+Passenger with luggage stands in front of the robot while robots scans the passenger (again with simulated rays and symbol in the corner). The idea is that visual features of the passenger are learned for the subsequent following task.
+
+### Scene 8
+Boarding pass is presented to the robot so that it knows what the destination is. 
+
+### Scene 9
+
+
+### Scene 10
 
 
 Some research info on transit passengers on key airports
