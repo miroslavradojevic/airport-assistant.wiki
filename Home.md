@@ -27,11 +27,12 @@ Demonstrate both by showing robot movement in a crowded terminal hall. Robot mov
 Give an overview of what is happening from the bird view: show the robot moving ahead with lidar rays reaching the surrounding objects. Put markers for the people and walls.
 
 
+
 ### Scene 6
 Similarly as with Scene 5, show symbols for the next set of AI functionalities: passenger guidance and passenger following. Animate it and show each feature with a symbol.
 
 ### Scene 7
- 
+Passenger with luggage stands in front of the  
 
 
 Some research info on transit passengers on key airports
