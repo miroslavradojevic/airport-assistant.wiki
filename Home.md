@@ -26,7 +26,7 @@ Demonstrate both by showing robot movement in a crowded terminal hall. Robot mov
 ### Scene 5.1 (TODO)
 Give an overview of what is happening from the bird view: show the robot moving ahead with lidar rays reaching the surrounding objects. Put markers for the people and walls.
 
-
+TODO: add drawing
 
 ### Scene 6
 Similarly as with Scene 5, show symbols for the next set of AI functionalities: passenger guidance and passenger following. Animate it and show each feature with a symbol.
@@ -35,17 +35,27 @@ Similarly as with Scene 5, show symbols for the next set of AI functionalities: 
 Passenger with luggage stands in front of the robot while robots scans the passenger (again with simulated rays and symbol in the corner). The idea is that visual features of the passenger are learned for the subsequent following task.
 
 ### Scene 8
-Boarding pass is presented to the robot so that it knows what the destination is. 
+Boarding pass is presented to the robot so that it knows what the destination is. It is scanned in a similar way as the passenger and symbols indicate that the destination gate is inferred from the scan.
 
 ### Scene 9
-
+Guidance mode: robot goes ahead while the passenger follows the robot in the direction towards the gate. Symbol in the top corner indicates that they are heading towards the gate read in the Scene 8
 
 ### Scene 10
+Passenger and robot reach the destination gate. Passenger picks up the luggage and reports at the gate desk before boarding - mission accomplished.
 
+### Scene 11 (TODO)
+Show and exploded view of the key hardware components used within the robot: lidar, camera, depth and inertial measurement. They can be seen as symbols that expand from the robot body.
 
-Some research info on transit passengers on key airports
+### Scene 12 (TODO)
+Give here (or perhaps at an earlier point in the animation) infomation about the numbers of transit passengers on some well-known transit airports. Some research info on transit passengers on key airports
 [https://www.worldairportawards.com/worlds-best-transit-airports-2019/](https://www.worldairportawards.com/worlds-best-transit-airports-2019/)
 [Schiphol](https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table?dl=30C5B)
 [Frankfurt](https://www.fraport.com/en/misc/binaer/traffic-figures/air-traffic-statistic/current_air_traffic_statistics/_jcr_content.file/air-traffic-statistics-2018.pdf)
 [Heathrow](https://www.heathrow.com/company/about-heathrow/company-information/facts-and-figures)
+Show pie chart for each airport and share of the transit passengers along with absolute numbers (there are millions). This gives info on how intensive such transport is and reasons for having a robot helper as changing gates can be tedious especially in an unknown environment.
+ 
+### Scene 13
+Show Nuctech logo at the very end.
+
+
 
