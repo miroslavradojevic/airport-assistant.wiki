@@ -28,7 +28,10 @@ Give an overview of what is happening from the bird view: show the robot moving 
 
 
 ### Scene 6
-Similarly as with Scene 5, demonstrate that 
+Similarly as with Scene 5, show symbols for the next set of AI functionalities: passenger guidance and passenger following. Animate it and show each feature with a symbol.
+
+### Scene 7
+ 
 
 
 Some research info on transit passengers on key airports
