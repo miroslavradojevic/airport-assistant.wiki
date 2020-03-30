@@ -18,6 +18,8 @@ Issue: when importing SVG files into blender, to avoid [loss of color and defini
 ### Scene 4
 Introduce the collision avoidance and indoor navigation functionalities - do it graphically, with symbols for each feature and affiliate with robot.
 
+
+
 ### Scene 5
 Demonstrate both by showing robot movement in a crowded terminal hall. Robot moves from left to right among passengers and shows rays representing either camera or laser (lidar).
 
