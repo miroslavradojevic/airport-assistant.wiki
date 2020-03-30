@@ -34,6 +34,8 @@ Similarly as with Scene 5, show symbols for the next set of AI functionalities: 
 ### Scene 7
 Passenger with luggage stands in front of the robot while robots scans the passenger (again with simulated rays and symbol in the corner). The idea is that visual features of the passenger are learned for the subsequent following task.
 
+![Scene 07 - Visual scan passenger](https://github.com/miroslavradojevic/airport-assistant/blob/master/assets/sketch/scene_07.jpg)
+
 ### Scene 8
 Boarding pass is presented to the robot so that it knows what the destination is. It is scanned in a similar way as the passenger and symbols indicate that the destination gate is inferred from the scan.
 
