@@ -23,6 +23,12 @@ Introduce the collision avoidance and indoor navigation functionalities - do it 
 ### Scene 5
 Demonstrate both by showing robot movement in a crowded terminal hall. Robot moves from left to right among passengers and shows rays representing either camera or laser (lidar).
 
+### Scene 5.1 (TODO)
+Give an overview of what is happening from the bird view: show the robot moving ahead with lidar rays reaching the surrounding objects. Put markers for the people and walls.
+
+
+### Scene 6
+Similarly as with Scene 5, demonstrate that 
 
 
 Some research info on transit passengers on key airports
