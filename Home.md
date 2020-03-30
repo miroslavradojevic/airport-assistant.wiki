@@ -39,6 +39,8 @@ Passenger with luggage stands in front of the robot while robots scans the passe
 ### Scene 8
 Boarding pass is presented to the robot so that it knows what the destination is. It is scanned in a similar way as the passenger and symbols indicate that the destination gate is inferred from the scan.
 
+![Scene 08 - Scan boarding pass, determine the destination gate](https://github.com/miroslavradojevic/airport-assistant/blob/master/assets/sketch/scene_08.jpg)
+
 ### Scene 9
 Guidance mode: robot goes ahead while the passenger follows the robot in the direction towards the gate. Symbol in the top corner indicates that they are heading towards the gate read in the Scene 8
 
