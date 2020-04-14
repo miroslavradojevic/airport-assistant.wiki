@@ -46,7 +46,7 @@ Guidance mode: robot goes ahead while the passenger follows the robot in the dir
 
 ![Scene 09 - Move towards the destination gate](https://github.com/miroslavradojevic/airport-assistant/blob/master/assets/sketch/scene_09.jpg)
 
-### Scene 9.1 (TODO)
+### Scene 9.1
 Extend it with the bird-view mapping of the navigation, similarly as in Scene 5.1
 
 ### Scene 10
