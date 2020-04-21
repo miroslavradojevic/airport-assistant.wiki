@@ -5,6 +5,8 @@
 
 [Copy material to another object?](https://blender.stackexchange.com/questions/7044/copy-material-to-another-object)
 
+[How to Align the Objects in Blender](https://youtu.be/OxwymKy0I7g)
+
 ## Video examples:
 [Milvus Robotics | Autonomous Mobile Robots (AMRs) in Action](https://vimeo.com/267241468)
 
